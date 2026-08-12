@@ -1,0 +1,312 @@
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+
+body{
+
+font-family:Arial, Helvetica, sans-serif;
+
+background:linear-gradient(
+135deg,
+#ffe0ec,
+#fff8fb
+);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+min-height:100vh;
+
+overflow:hidden;
+
+}
+
+.gift-section{
+
+text-align:center;
+
+width:90%;
+
+max-width:700px;
+
+}
+
+h1{
+
+font-size:45px;
+
+color:#ff3366;
+
+margin-bottom:20px;
+
+}
+
+.gift-box{
+
+font-size:150px;
+
+cursor:pointer;
+
+transition:.4s;
+
+user-select:none;
+
+}
+
+.gift-box:hover{
+
+transform:scale(1.1) rotate(-5deg);
+
+}
+
+.hidden{
+
+display:none;
+
+}
+
+.surprise{
+
+background:white;
+
+padding:35px;
+
+border-radius:20px;
+
+box-shadow:0 15px 30px rgba(0,0,0,.2);
+
+animation:fadeIn .8s;
+
+margin-top:30px;
+
+}
+
+.surprise h2{
+
+color:#ff3366;
+
+margin-bottom:20px;
+
+}
+
+.surprise p{
+
+font-size:20px;
+
+line-height:35px;
+
+color:#444;
+
+}
+
+button{
+
+margin-top:30px;
+
+padding:15px 35px;
+
+border:none;
+
+border-radius:40px;
+
+background:#ff3366;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+button:hover{
+
+background:#ff6699;
+
+transform:translateY(-5px);
+
+}
+
+.hearts-container{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+}
+
+.heart{
+
+position:absolute;
+
+bottom:-50px;
+
+animation:heartFloat linear forwards;
+
+}
+
+@keyframes heartFloat{
+
+from{
+
+transform:
+translateY(0)
+rotate(0deg);
+
+opacity:1;
+
+}
+
+to{
+
+transform:
+translateY(-120vh)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:scale(.8);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+/* ==========================
+   MOBILE RESPONSIVE
+========================== */
+
+@media (max-width:768px){
+
+    body{
+        min-height:100svh;
+        padding:20px;
+        overflow:hidden;
+    }
+
+    .gift-section{
+        width:100%;
+        max-width:500px;
+        padding:10px;
+    }
+
+    .gift-section h1{
+        font-size:32px;
+        line-height:1.25;
+        margin-bottom:15px;
+    }
+
+    .gift-section > p{
+        font-size:16px;
+        margin-bottom:15px;
+    }
+
+    /* GIFT */
+
+    .gift-box{
+        font-size:110px;
+    }
+
+    /* SURPRISE CARD */
+
+    .surprise{
+        width:100%;
+        padding:25px 20px;
+        margin-top:20px;
+        border-radius:18px;
+    }
+
+    .surprise h2{
+        font-size:25px;
+        margin-bottom:15px;
+    }
+
+    .surprise p{
+        font-size:17px;
+        line-height:1.7;
+    }
+
+    /* BUTTON */
+
+    button{
+        width:100%;
+        padding:14px 20px;
+        font-size:16px;
+        margin-top:22px;
+    }
+
+}
+
+
+/* ==========================
+   SMALL PHONES
+========================== */
+
+@media (max-width:480px){
+
+    .gift-section h1{
+        font-size:27px;
+    }
+
+    .gift-section > p{
+        font-size:14px;
+    }
+
+    .gift-box{
+        font-size:90px;
+    }
+
+    .surprise{
+        padding:22px 16px;
+    }
+
+    .surprise h2{
+        font-size:22px;
+    }
+
+    .surprise p{
+        font-size:15px;
+        line-height:1.6;
+    }
+
+    button{
+        font-size:15px;
+        padding:13px 18px;
+    }
+
+}

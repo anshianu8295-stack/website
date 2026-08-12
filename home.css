@@ -1,0 +1,798 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    overflow:hidden;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+}
+/* ==========================
+   BACKGROUND
+========================== */
+
+.background{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:linear-gradient(
+
+        to bottom,
+
+        #081b33,
+
+        #0f3460,
+
+        #16213e
+
+    );
+
+    z-index:-3;
+
+}
+/* ==========================
+   MOON
+========================== */
+
+/* ==========================
+   MOON
+========================== */
+
+.moon{
+
+    position:absolute;
+
+    top:70px;
+
+    right:90px;
+
+    width:140px;
+
+    height:140px;
+
+    border-radius:50%;
+
+    background:#ffffff;
+
+    box-shadow:
+        0 0 20px white,
+        0 0 50px white,
+        0 0 80px white;
+
+    animation:moonGlow 3s infinite alternate;
+
+}
+
+@keyframes moonGlow{
+
+    from{
+
+        box-shadow:
+            0 0 20px white,
+            0 0 50px white,
+            0 0 80px white;
+
+    }
+
+    to{
+
+        box-shadow:
+            0 0 40px white,
+            0 0 80px white,
+            0 0 120px white;
+
+    }
+
+}
+
+.hero{
+
+    text-align:center;
+
+    color:white;
+
+    z-index:10;
+
+    max-width:700px;
+
+    padding:20px;
+
+    animation:fadeUp 1.5s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+.hero h1{
+
+    font-size:70px;
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+
+}
+.hero p{
+
+    font-size:24px;
+
+    color:#f3f3f3;
+
+    margin-bottom:40px;
+
+    line-height:1.7;
+
+}
+.hero button{
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:white;
+
+    color:#ff3366;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+.hero button:hover{
+
+    transform:translateY(-5px);
+
+    background:#ff3366;
+
+    color:white;
+
+    box-shadow:
+
+        0 10px 30px rgba(255,51,102,.5);
+
+}
+/* ==========================
+   MOBILE
+========================== */
+
+/* ==========================
+   MOBILE RESPONSIVE
+========================== */
+
+@media (max-width: 768px){
+
+    body{
+        min-height: 100svh;
+        overflow:hidden;
+    }
+
+    /* HERO */
+
+    .hero{
+        width:92%;
+        max-width:100%;
+        padding:15px;
+    }
+
+    .hero h1{
+        font-size:42px;
+        line-height:1.15;
+        margin-bottom:18px;
+    }
+
+    .hero p{
+        font-size:17px;
+        line-height:1.6;
+        margin-bottom:25px;
+    }
+
+    .hero button{
+        padding:14px 30px;
+        font-size:17px;
+        width:auto;
+    }
+
+    /* MOON */
+
+    .moon{
+        width:75px;
+        height:75px;
+
+        top:25px;
+        right:25px;
+    }
+
+    /* COUNTDOWN */
+
+    .countdown{
+        margin:25px 0;
+    }
+
+    .countdown h2{
+        font-size:22px;
+        margin-bottom:15px;
+    }
+
+    .timer{
+        gap:8px;
+    }
+
+    .time-box{
+        width:65px;
+        height:65px;
+        border-radius:12px;
+    }
+
+    .time-box span{
+        font-size:22px;
+    }
+
+    .time-box small{
+        font-size:10px;
+    }
+
+    /* CLOUDS */
+
+    .cloud{
+        transform:scale(.6);
+    }
+
+    /* BALLOONS */
+
+    .balloon{
+        width:40px;
+        height:55px;
+    }
+
+}
+
+
+/* ==========================
+   SMALL PHONES
+========================== */
+
+@media (max-width:480px){
+
+    .hero{
+        width:94%;
+    }
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .hero p{
+        font-size:15px;
+        line-height:1.5;
+    }
+
+    .hero button{
+        font-size:15px;
+        padding:13px 25px;
+    }
+
+    .moon{
+        width:60px;
+        height:60px;
+        top:20px;
+        right:20px;
+    }
+
+    .countdown h2{
+        font-size:19px;
+    }
+
+    .timer{
+        gap:6px;
+    }
+
+    .time-box{
+        width:58px;
+        height:58px;
+    }
+
+    .time-box span{
+        font-size:19px;
+    }
+
+    .time-box small{
+        font-size:9px;
+    }
+
+}
+/* ==========================
+   STARS
+========================== */
+
+.stars{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    overflow:hidden;
+
+    z-index:-2;
+
+}
+
+.star{
+
+    position:absolute;
+
+    width:3px;
+
+    height:3px;
+
+    background:white;
+
+    border-radius:50%;
+
+    animation:twinkle 2s infinite;
+
+}
+
+@keyframes twinkle{
+
+    0%{
+        opacity:.2;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:.2;
+    }
+
+}
+/* ==========================
+   HEARTS
+========================== */
+
+.hearts-container{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:1;
+
+}
+
+.heart{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    color:#ff4d88;
+
+    animation:floatHeart linear forwards;
+
+}
+
+@keyframes floatHeart{
+
+    from{
+
+        transform:
+        translateY(0)
+        rotate(0deg);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:
+        translateY(-120vh)
+        rotate(360deg);
+
+        opacity:0;
+
+    }
+
+}
+/* ==========================
+   BALLOONS
+========================== */
+
+.balloons-container{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+}
+
+.balloon{
+
+    position:absolute;
+
+    bottom:-120px;
+
+    width:60px;
+
+    height:80px;
+
+    border-radius:50%;
+
+    animation:balloonFloat linear forwards;
+
+}
+
+.balloon::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:2px;
+
+    height:50px;
+
+    background:white;
+
+    left:50%;
+
+    top:80px;
+
+}
+
+@keyframes balloonFloat{
+
+    from{
+
+        transform:
+        translateY(0);
+
+    }
+
+    to{
+
+        transform:
+        translateY(-120vh);
+
+    }
+
+}
+/* ==========================
+   CLOUDS
+========================== */
+
+.cloud{
+
+    position:absolute;
+
+    width:220px;
+
+    height:70px;
+
+    background:white;
+
+    opacity:.18;
+
+    border-radius:100px;
+
+}
+
+.cloud::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    background:white;
+
+    left:30px;
+
+    top:-35px;
+
+}
+
+.cloud::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:110px;
+
+    height:110px;
+
+    border-radius:50%;
+
+    background:white;
+
+    right:30px;
+
+    top:-45px;
+
+}
+
+.cloud1{
+
+    top:90px;
+
+    left:-300px;
+
+    animation:moveCloud 45s linear infinite;
+
+}
+
+.cloud2{
+
+    top:220px;
+
+    left:-450px;
+
+    animation:moveCloud 60s linear infinite;
+
+}
+
+.cloud3{
+
+    top:350px;
+
+    left:-600px;
+
+    animation:moveCloud 70s linear infinite;
+
+}
+
+@keyframes moveCloud{
+
+    from{
+
+        transform:translateX(0);
+
+    }
+
+    to{
+
+        transform:translateX(1900px);
+
+    }
+
+}
+/* ==========================
+   FLOWER PETALS
+========================== */
+
+.petals-container{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    top:0;
+
+    left:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+}
+
+.petal{
+
+    position:absolute;
+
+    top:-40px;
+
+    animation:fallPetal linear forwards;
+
+}
+
+@keyframes fallPetal{
+
+    from{
+
+        transform:
+        translateY(0)
+        rotate(0deg);
+
+    }
+
+    to{
+
+        transform:
+        translateY(120vh)
+        rotate(360deg);
+
+    }
+
+}
+/* ==========================
+   COUNTDOWN
+========================== */
+
+.countdown{
+
+    margin:40px 0;
+
+}
+
+.countdown h2{
+
+    color:white;
+
+    margin-bottom:25px;
+
+    font-size:28px;
+
+}
+
+.timer{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.time-box{
+
+    width:90px;
+
+    height:90px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(8px);
+
+    border-radius:15px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border:1px solid rgba(255,255,255,.3);
+
+}
+
+.time-box span{
+
+    font-size:30px;
+
+    color:white;
+
+    font-weight:bold;
+
+}
+
+.time-box small{
+
+    color:#f8f8f8;
+
+    margin-top:5px;
+
+}
+#passwordScreen{
+
+height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+background:#081b33;
+
+color:white;
+
+}
+
+#password{
+
+padding:15px;
+
+width:250px;
+
+border-radius:10px;
+
+border:none;
+
+font-size:18px;
+
+}
+
+#error{
+
+color:red;
+
+margin-top:15px;
+
+}
